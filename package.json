@@ -1,0 +1,36 @@
+{
+	"name": "@osmoramails/plugin-email-tracking",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./ui": "./src/ui.tsx"
+	},
+	"osmoramails": {
+		"id": "email-tracking",
+		"name": "Read receipts",
+		"description": "See when a sent message is opened, with a tracking pixel.",
+		"kind": "feature",
+		"legacy": true,
+		"requires": {
+			"app-email": "^1.0.0"
+		},
+		"osmoramails": ">=0.1.0",
+		"capabilities": [
+			"tables",
+			"env",
+			"messages:read",
+			"domains:read",
+			"email:transformHtml"
+		],
+		"repository": "Osmora-Capital/plugin-email-tracking"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*"
+	},
+	"peerDependencies": {
+		"react": "*"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
